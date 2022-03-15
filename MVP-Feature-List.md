@@ -1,10 +1,16 @@
 ## 1. New account, Login, and Logout.
 - Users will be able to create new accounts, login, and log out. 
 - All users will be able to have access to a 'Demo' user.
-## 2. Listing a Spot
-- Logged in users can post a Spot on the app.
-- Logged in users can view all of their listings on the app.
-- Logged in users can edit / delete their posted Spots in the app.
-## 3. Reviewing Spots
-- Logged in users can view, post, edit, and delete a review.
-- Logged in users can view, add, edit, and delete a rating.
+## 2. Posting a Photo
+- Logged in users can post a Photo on the app.
+- Logged in users can view all of their Photos on the app.
+- Logged in users can delete their posted Photo in the app.
+- Logged in users can edit their Photo Caption in the app.
+## 3. Commenting on a Photo
+- Logged in users can view, post, edit, and delete a comment on a photo.
+- Logged in users can like or un-like a comment.
+## 4. Liking a Photo
+- Logged in users can like or un-like a Photo.
+## 5. Following another User
+- Logged in users can follow another user.
+- Logged in users' feed will be photos posted by the users they followed.
