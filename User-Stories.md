@@ -40,8 +40,8 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 
 ## Comments
 - As a logged-in user, I would like to comment on a photo.
-   - After a comment is posted, I would like to be able to edit the comment if I decide to change it later on.
-- As an unregistered and unauthorized user, I want to be able to see the comments for a photo.
+   - After a comment is posted, I would like to be able to edit the comment posted by me if I decide to change it later on.
+
 
 
 
