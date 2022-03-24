@@ -36,13 +36,16 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 - As a logged-in user, I want to upload and post my photo, as well as add a personal caption to the photo.
    - After posting the photo, I want to be able to delete the photo if I don't want it on my profile anymore.
    - After posting the photo, I want to be able to edit my caption if I decide to change it later on.
-- As a logged-in user, I want to be able to see the posts of the people I follow.
+- As a logged-in user, I want to be able to see all the posts on the homepage.
 
 ## Comments
 - As a logged-in user, I would like to comment on a photo.
    - After a comment is posted, I would like to be able to edit the comment if I decide to change it later on.
 - As an unregistered and unauthorized user, I want to be able to see the comments for a photo.
 
+
+
+# Stretch Goals (features that will be implemented later on for the User)
 ## Likes
 - As a logged-in user, I want to be able to Like a photo or comment.
    - After Liking a photo or comment, I want to be able to un-like it if I decide to change it later on.
