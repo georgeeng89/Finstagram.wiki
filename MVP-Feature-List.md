@@ -9,10 +9,12 @@
 ## 3. Commenting on a Photo
 - Logged in users can view, post, edit, and delete a comment on a photo.
 - Logged in users can like or un-like a comment.
-## 4. Liking a Photo
+
+# Stretch Goals
+## 1. Liking a Photo
 - Logged in users can like or un-like a Photo.
 - All users can view amount of likes on a Photo.
-## 5. Following another User
+## 2. Following another User
 - Logged in users can follow and unfollow another user.
 - Logged in users can view a list of followers for another user.
 - Logged in users can view who is following them.
